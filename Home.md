@@ -46,5 +46,13 @@ ABSTRACCIÓN
 
  Modularidad: Son abstracciones lógicamente relacionados, cada grupo es un módulo re-utilizable, así se evita el copy-paste innecesario de clase.
 
+JAVA concepts (inv.)
+ -JVM
+ -Bytecode
+ -Java API
+ -JRE
+
+
+
 
 
