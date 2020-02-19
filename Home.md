@@ -1,11 +1,11 @@
-Welcome to the pradowiki wiki!
+Welcome to the pradowiki wiki wiki!
 
 el día 12feb leimos los documentos del protocolo del curso y estudiamos las características básicas del POO
 clase, herencia, objeto, atributos, etc
 
 dia 14 feb sv:3
 empezamos continuando el estudio del POO
-el estudio del paradigma(teórico) el poo es un paradigma
+el estudio del paradigma(teórico) el POO es un paradigma
 ejemplos de el paradigma funcional:
 scheme, Lisp, F#
 
@@ -31,3 +31,20 @@ ABSTRACCIÓN
  - Podría considerarse como un tipo de molde, es decir, este define el cómo se va a ver el objeto, sin embargo no define a este.
 
 **Atributos == Características del objeto**
+
+19feb otra continuación del tema - POO
+
+ Métodos: operaciones que permiten hacer cambios en los atributos de un objeto, estos definen su interfaz (ej: los pedales de un carro, interfaz: todo con lo que uno pueda interactuar en el carro)
+
+**OBJETO == INSTANCIA**
+
+ Herencia: Es el compartir partes de código entre diferentes objetos, se dice que hay clases "padres" o "superclases, por lo tanto la clase "hija" sería clase derivada o subclase. La herencia permite que las subclases puedan heredar, cambiar y optimizar los métodos que extrae de su padre.
+
+ Poliformismo: Permite tratar diferentes objetos de una manera similar, una subclase puede modificar los métodos heredados de su "padre", a esto se le llama overriding. (Esto no se puede tener sin herencia, sería imposible)
+
+ Sobrecarga: Tener en una clase dos o más métodos con el mismo nombre pero diferentes atributos.
+
+ Modularidad: Son abstracciones lógicamente relacionados, cada grupo es un módulo re-utilizable, así se evita el copy-paste innecesario de clase.
+
+
+
