@@ -52,6 +52,11 @@ JAVA concepts (inv.)
  -Java API
  -JRE
 
+21feb - Cierre del tema POO
+
+ Este día se desarrollaron actividades con Legos y se reforzaron los diferentes conceptos principales de POO
+
+
 
 
 
