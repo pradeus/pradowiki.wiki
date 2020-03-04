@@ -61,6 +61,36 @@ herramientas para crear diagramas de clase:
 *************** 
 
 Analysis phase:
- In this phase you need to do a deeper research to understand what you need to do.
- Most of the time the investor isnt sure of what he/she wants
- You can use user stories
+ -In this phase you need to do a deeper research to understand what you need to do.
+ -Most of the time the investor isnt sure of what he/she wants.
+ -You can use user stories.(helps to find requirements, as user i want to... as admin i want to... etc)
+
+Prototypes: prototypes are the basic version of the solution.
+
+Don't rely 100% in design, things change throughout the development of the software.(final version is not usually the same as his first versions)
+
+Finding associations can lead you to remove old classes or add new classes.
+Classes who don't associate with nothing are just a waste of memory.
+
+then...
+ Add attributes and methods to each identified class.
+
+_____________________
+---DESIGN PATTERNS---
+_____________________
+
+ There are few rules that you've got to know to develop in Java.
+ It is a general reusable solution, it usually helps for software design.
+ A pattern is a proven solution for a problem.
+ Design patterns use usually known by many software professionals across the world.
+
+They can be classified as two criteria:
+ -Purpose
+ -Scope
+
+Purpose reflect what a pattern does
+Scope specifies if the pattern applies to classes or objects
+
+
+
+
