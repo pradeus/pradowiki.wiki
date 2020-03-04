@@ -36,7 +36,7 @@ diagrama de clases
 
 
 Association:
-Diferencia entre composicion y agregación *****
+Diferencia entre composicion(relación fuerte) y agregación(relación débil) *****
 
 27feb 
 
@@ -44,5 +44,23 @@ Recibimos una tutoría de sockets y tips que nos ayudaban para la progra que ten
 
 4 marzo
 
+:diagramas subscription and association:
 
+herramientas para crear diagramas de clase:
+ -Microsoft Visio
+ -Lucid Chart
+ -IBM Rational software Architect
+ -Eclipse Plugins
+ -DIA
 
+¿Cómo sabemos qué es un buen diseño?
+ El POO permite desarrollar buenos diseños para las bases de la programada, al menos permite facilidad para desarrollar sus bases.
+ 
+***************
+:scrum diagram:
+*************** 
+
+Analysis phase:
+ In this phase you need to do a deeper research to understand what you need to do.
+ Most of the time the investor isnt sure of what he/she wants
+ You can use user stories
