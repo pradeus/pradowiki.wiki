@@ -36,11 +36,13 @@ diagrama de clases
 
 
 Association:
-Diferencia entre composicion y agregación 
+Diferencia entre composicion y agregación *****
 
 27feb 
 
 Recibimos una tutoría de sockets y tips que nos ayudaban para la progra que tenemos que entregar 
+
+4 marzo
 
 
 
