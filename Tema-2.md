@@ -91,6 +91,9 @@ They can be classified as two criteria:
 Purpose reflect what a pattern does
 Scope specifies if the pattern applies to classes or objects
 
+Creational: Oriented to creation of objects
+Structural: Deals with the composition of the clases or objects
+Behavioral: Characterize the ways in which classes or objects interact and distribute responsibility
 
 
 
