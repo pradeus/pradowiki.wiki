@@ -117,11 +117,21 @@ ABSTRACT FACTORY:
  -You want to provide a class library of products and you w//
  -Helpful for GUI
 
-STRUCTURAL PATTERNS:
+STRUCTURAL PATTERNS:(structure research**)
  Are concerned with how classes and objects are composed to frome larger structures.
  Describe ways to compose objects to realize new functionalities.
  Change compositions at run-time.
 
-FACADE:
+FACADE:(structure research**)
  Provide a unified interface to a set if interfaces in a subsystem. Facade defines a higher level interface that makes subsystem, easier to use.
- 
+
+ collabs:
+ -Clients communicae with the subsystem by sending requis to Facade, which forwards to the appropiate
+
+ Apply when:
+ when you want to provide a simple GUI to a complex system
+ You want to give a simple default view
+ Facade decouples the subsystem from clients
+ You want to define an entry point into a subsystem while hiding complexity
+ (Facade is and old version of modern code merch)
+
