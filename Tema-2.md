@@ -134,4 +134,22 @@ FACADE:(structure research**)
  Facade decouples the subsystem from clients
  You want to define an entry point into a subsystem while hiding complexity
  (Facade is and old version of modern code merch)
+ -CONSEQUENCES OF FACADE
+ system usage becomes less complicated
+ 
+ADAPTER
+ Purpose: it aloud two classes to work together which were not meant to work together(not compatible)
+ 
+BEHAVIORAL PATTERNS:
+ They're concerned with algorithms and the assignment of responsabilities between objects
+ Describe the patterns of communication between classes or objects
+ Let you concentrate on the interconnection between objects
+ (observer structure research)
+ it's applied when...
+An abstractions has two aspects: one dependent on the other
+A change to one object requires changing others and you don't know how many other are.
+ 
+HMWK
+research - what is an achitectural pattern.
+(Model view controller)
 
