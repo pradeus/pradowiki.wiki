@@ -95,5 +95,33 @@ Creational: Oriented to creation of objects
 Structural: Deals with the composition of the clases or objects
 Behavioral: Characterize the ways in which classes or objects interact and distribute responsibility
 
+6mar
 
+*quiz 2 - cierre de clase de poo*
 
+Creational patterns:
+ - Abstracts are the instantiation process(simplification)
+ - Help make a system indipendent of how its objects are created, composed and represented
+It has two main focuses; 
+ *-Encapsulates the knowledge about which concrete classes the system uses
+ *-Hides how instances of the classes are created and put together
+
+SINGLETON: there must be exactly one instance of a class and it must be accessible from a well-known access point
+
+ABSTRACT FACTORY:
+ -Defined structure(web research**)
+ -Helps to find easily the by ordering objects as families(co-dependent group of classes)//
+ -Normally a single instance of a ConcreteFactory is created, composed and represented
+ -A system should be configured with one of multiple families of products
+ -A family of related product objects is designed to be used together and you need to enforce this constraint
+ -You want to provide a class library of products and you w//
+ -Helpful for GUI
+
+STRUCTURAL PATTERNS:
+ Are concerned with how classes and objects are composed to frome larger structures.
+ Describe ways to compose objects to realize new functionalities.
+ Change compositions at run-time.
+
+FACADE:
+ Provide a unified interface to a set if interfaces in a subsystem. Facade defines a higher level interface that makes subsystem, easier to use.
+ 
