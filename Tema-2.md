@@ -153,3 +153,19 @@ HMWK
 research - what is an achitectural pattern.
 (Model view controller)
 
+11marzo
+
+bootstrap(research)
+
+ARCHITECTURAL PATTERNS:
+ -Before design starts, softwae architects define the architecture of the system
+ -Architecture involves defining the components of the system. Components are the pieces of the system.
+
+ (search architectural patterns as example)
+
+MVC = Model view controller 
+ -MVC is the one of the most common architectural patterns
+ -MODEL: Stores data that is retreived to the controller and displayed in the view. When a change in data occurs, the controller updates the model.
+(**persistent data research**)
+ -VIEW: Requests information from the model that it uses to generate an output representation to the user.
+ -CONTROLLER: Controller sends commands to the model to update the model's state. It can also sends commands to the view to update the representation of the model
