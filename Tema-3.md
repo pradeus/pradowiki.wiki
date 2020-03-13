@@ -52,3 +52,6 @@ The data in the array are next to each sequentially in memory
   *A list can grow and shrink on demand.
   *Any application which has to deal with an unknown number of objects will need to use a linked list.
 
+ -A node contains a data field that is a reference to another node. This is how the nodes are linked
+ -So each node holds is composed if data and a reference to another node in the list.
+ -The las node of the list "points" to null in the node reference field
