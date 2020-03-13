@@ -21,7 +21,7 @@ How can we implement ADT in Java?
 
 Which ops should be inside an ADT?
 
-ARRAYS:
+*ARRAYS:*
  - They have limited extent.
  - There is no keyword with which
 
@@ -32,6 +32,23 @@ int a[];
 int[] a = new int[10];
 int[] b = {5, 4, 2, 1};
 
+13marzo - continuacion 
 
+Array limitations:
+Changing size of an array is expensive
+ -creates a new array
+ -copying the data from the old array into the new array of the new size
 
+The data in the array are next to each sequentially in memory
+ -inserting an item inside the array requires shifting some other data in this array
+
+*MATRIX*
+ It can be thought as a two-dimensional array or an array of arrays.
+ 
+*LINKED-LISTS*
+ -A linear data structure where each element(node) is a separate  object and not necessarily adjacent in memory.
+ -A dynamic data structure.
+  *The number of nodes is not fixed.
+  *A list can grow and shrink on demand.
+  *Any application which has to deal with an unknown number of objects will need to use a linked list.
 
