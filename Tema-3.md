@@ -54,4 +54,4 @@ The data in the array are next to each sequentially in memory
 
  -A node contains a data field that is a reference to another node. This is how the nodes are linked
  -So each node holds is composed if data and a reference to another node in the list.
- -The las node of the list "points" to null in the node reference field
+ -The last node of the list "points" to null in the node reference field
