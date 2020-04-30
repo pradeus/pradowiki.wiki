@@ -55,3 +55,10 @@ The data in the array are next to each sequentially in memory
  -A node contains a data field that is a reference to another node. This is how the nodes are linked
  -So each node holds is composed if data and a reference to another node in the list.
  -The last node of the list "points" to null in the node reference field
+
+29 abr
+se reanuda el curso de manera virtual debido al coronacaos
+
+se explican diferentes medidas a tomar para la reanudacion del curso y de que manera se va a manejar
+
+en resumen la clase tuvo dos actividades y se repasaron conceptos principales del curso.
