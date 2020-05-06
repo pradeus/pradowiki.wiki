@@ -62,3 +62,9 @@ se reanuda el curso de manera virtual debido al coronacaos
 se explican diferentes medidas a tomar para la reanudacion del curso y de que manera se va a manejar
 
 en resumen la clase tuvo dos actividades y se repasaron conceptos principales del curso.
+
+6 may
+
+Why do we need modeling?
+ -It makes easier the communication, control of the system's architecture and to understand the system.
+ - class diagram 
